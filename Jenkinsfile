@@ -98,6 +98,14 @@ pipeline {
                 )
             }
         }
+        {
+        stage('Deploy to Staging') {
+            steps {
+        
+        sh "kubectl apply -f deployment-service.yaml"
+        }
+        }
+        }
 		
 		
 
